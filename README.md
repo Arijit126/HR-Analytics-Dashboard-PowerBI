@@ -5,7 +5,7 @@ An interactive HR Analytics Dashboard developed using Microsoft Power BI to anal
 
 ## Dashboard Preview
 
-<img src="HR Analytics/screenshots/Screenshot (138).png" />
+<img src="HR Analytics/screenshot/Screenshot (138).png" />
 
 ## Key Performance Indicators (KPIs)
 - Total Employees: 1.4K
